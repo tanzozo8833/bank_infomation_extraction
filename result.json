@@ -1,0 +1,885 @@
+[
+  {
+    "image": "1.png",
+    "fields": {
+      "recipient_bank": [
+        "Techcombank (TCB)",
+        "Cäm o'n ban dä sü dung dich vu cüa MBBank"
+      ],
+      "recipient_account": [
+        "19039807665019"
+      ],
+      "amount": "800,000 VND",
+      "datetime": "18:52 -19/10/2025"
+    },
+    "debug_regions": [
+      {
+        "region_text": "18:52",
+        "predicted_label": "datetime",
+        "confidence": 0.5975290536880493
+      },
+      {
+        "region_text": "uIl  56",
+        "predicted_label": "amount",
+        "confidence": 0.48496997356414795
+      },
+      {
+        "region_text": "Chuyén tién thanh cng",
+        "predicted_label": "recipient_account",
+        "confidence": 0.38037049770355225
+      },
+      {
+        "region_text": "800,000 VND",
+        "predicted_label": "amount",
+        "confidence": 0.6811284422874451
+      },
+      {
+        "region_text": "18:52 -19/10/2025",
+        "predicted_label": "datetime",
+        "confidence": 0.8728587031364441
+      },
+      {
+        "region_text": "TRAN MINH DANG",
+        "predicted_label": "amount",
+        "confidence": 0.40313977003097534
+      },
+      {
+        "region_text": "Techcombank (TCB)",
+        "predicted_label": "recipient_bank",
+        "confidence": 0.32960933446884155
+      },
+      {
+        "region_text": "19039807665019",
+        "predicted_label": "recipient_account",
+        "confidence": 0.8763787150382996
+      },
+      {
+        "region_text": "NGUYEN NGOC TUNG chuyen tien",
+        "predicted_label": "amount",
+        "confidence": 0.43370139598846436
+      },
+      {
+        "region_text": "Cäm o'n ban dä sü dung dich vu cüa MBBank",
+        "predicted_label": "recipient_bank",
+        "confidence": 0.4927821755409241
+      },
+      {
+        "region_text": "[0]",
+        "predicted_label": "amount",
+        "confidence": 0.6180332899093628
+      },
+      {
+        "region_text": "Chia sé",
+        "predicted_label": "recipient_account",
+        "confidence": 0.4858455955982208
+      },
+      {
+        "region_text": "Luu änh",
+        "predicted_label": "recipient_account",
+        "confidence": 0.4132508635520935
+      },
+      {
+        "region_text": "Lu'u mäu",
+        "predicted_label": "recipient_account",
+        "confidence": 0.28478699922561646
+      },
+      {
+        "region_text": "VIETNAMESE",
+        "predicted_label": "amount",
+        "confidence": 0.2286558598279953
+      },
+      {
+        "region_text": "owomen's day",
+        "predicted_label": "datetime",
+        "confidence": 0.2981244921684265
+      },
+      {
+        "region_text": "Thu'c hién giao dich khäc",
+        "predicted_label": "amount",
+        "confidence": 0.3847751319408417
+      }
+    ]
+  },
+  {
+    "image": "2.png",
+    "fields": {
+      "recipient_bank": [
+        ""
+      ],
+      "recipient_account": [
+        "0973 2344 51"
+      ],
+      "amount": "VND 300,000",
+      "datetime": "30 thg 10, 2025 lúc 22:47"
+    },
+    "debug_regions": [
+      {
+        "region_text": "22:47",
+        "predicted_label": "datetime",
+        "confidence": 0.5407134294509888
+      },
+      {
+        "region_text": "uIl 5G 9",
+        "predicted_label": "datetime",
+        "confidence": 0.37101417779922485
+      },
+      {
+        "region_text": "4 Zalo",
+        "predicted_label": "datetime",
+        "confidence": 0.4504074156284332
+      },
+      {
+        "region_text": "TECHCOMBANK",
+        "predicted_label": "recipient_account",
+        "confidence": 0.3997722268104553
+      },
+      {
+        "region_text": "Chuyén thánh cng",
+        "predicted_label": "recipient_account",
+        "confidence": 0.426062673330307
+      },
+      {
+        "region_text": "T6i NGUYEN NGOC TUNG",
+        "predicted_label": "amount",
+        "confidence": 0.5164888501167297
+      },
+      {
+        "region_text": "VND 300,000",
+        "predicted_label": "amount",
+        "confidence": 0.6990675926208496
+      },
+      {
+        "region_text": "Tai khoän nhän",
+        "predicted_label": "amount",
+        "confidence": 0.4054039716720581
+      },
+      {
+        "region_text": "Ngän hang TMCP Quän Di",
+        "predicted_label": "amount",
+        "confidence": 0.4294396936893463
+      },
+      {
+        "region_text": "0973 2344 51",
+        "predicted_label": "recipient_account",
+        "confidence": 0.8552244901657104
+      },
+      {
+        "region_text": "Löi nhán",
+        "predicted_label": "recipient_account",
+        "confidence": 0.3340742290019989
+      },
+      {
+        "region_text": "TRAN MINH DANG chuyen tien",
+        "predicted_label": "amount",
+        "confidence": 0.47226932644844055
+      },
+      {
+        "region_text": "Ngay thuc hién",
+        "predicted_label": "recipient_account",
+        "confidence": 0.44115638732910156
+      },
+      {
+        "region_text": "30 thg 10, 2025 lúc 22:47",
+        "predicted_label": "datetime",
+        "confidence": 0.8619363903999329
+      },
+      {
+        "region_text": "Mä giao dich",
+        "predicted_label": "recipient_account",
+        "confidence": 0.4116193950176239
+      },
+      {
+        "region_text": "FT25304638767533",
+        "predicted_label": "recipient_account",
+        "confidence": 0.8476657271385193
+      },
+      {
+        "region_text": "Day la khoan chi tiéu gi?",
+        "predicted_label": "datetime",
+        "confidence": 0.3055983781814575
+      },
+      {
+        "region_text": "Cng 1%/nám lái suát khi gúi thém tü 20Tr v6i ky",
+        "predicted_label": "amount",
+        "confidence": 0.30565351247787476
+      },
+      {
+        "region_text": "han 3, 6, 12 thäng. Tiét kiém ngay",
+        "predicted_label": "amount",
+        "confidence": 0.4438313841819763
+      },
+      {
+        "region_text": "Chia sé",
+        "predicted_label": "recipient_account",
+        "confidence": 0.4858455955982208
+      },
+      {
+        "region_text": "Luu ngui nhan  Chia tién",
+        "predicted_label": "recipient_account",
+        "confidence": 0.35493528842926025
+      },
+      {
+        "region_text": "Hoän thänh",
+        "predicted_label": "recipient_account",
+        "confidence": 0.439562052488327
+      }
+    ]
+  },
+  {
+    "image": "3.png",
+    "fields": {
+      "recipient_bank": [
+        ""
+      ],
+      "recipient_account": [],
+      "amount": "10,000vND",
+      "datetime": "25/10/202510:40:57"
+    },
+    "debug_regions": [
+      {
+        "region_text": "10:41zalozaQ",
+        "predicted_label": "amount",
+        "confidence": 0.6070705652236938
+      },
+      {
+        "region_text": "BIDV",
+        "predicted_label": "recipient_account",
+        "confidence": 0.4516664445400238
+      },
+      {
+        "region_text": "Giao dich thánh cng",
+        "predicted_label": "amount",
+        "confidence": 0.433603972196579
+      },
+      {
+        "region_text": "10,000vND",
+        "predicted_label": "amount",
+        "confidence": 0.6828838586807251
+      },
+      {
+        "region_text": "25/10/202510:40:57",
+        "predicted_label": "datetime",
+        "confidence": 0.7722843289375305
+      },
+      {
+        "region_text": "Dén:NGUYEN QUANG HUY",
+        "predicted_label": "amount",
+        "confidence": 0.3166983127593994
+      },
+      {
+        "region_text": "Tai khoän: 93992111552004",
+        "predicted_label": "recipient_account",
+        "confidence": 0.625985324382782
+      },
+      {
+        "region_text": "Tai:*M NHTMCP QuänDOi",
+        "predicted_label": "amount",
+        "confidence": 0.48494741320610046
+      },
+      {
+        "region_text": "& Luu danhba",
+        "predicted_label": "recipient_account",
+        "confidence": 0.2886262536048889
+      },
+      {
+        "region_text": "Nöi dung",
+        "predicted_label": "recipient_account",
+        "confidence": 0.41909489035606384
+      },
+      {
+        "region_text": "TRAN VAN CONG Chuyen tien",
+        "predicted_label": "amount",
+        "confidence": 0.36181700229644775
+      },
+      {
+        "region_text": "Sö tham chiéu",
+        "predicted_label": "recipient_account",
+        "confidence": 0.34801414608955383
+      },
+      {
+        "region_text": "020097048810251041052025cKi8671414",
+        "predicted_label": "recipient_account",
+        "confidence": 0.8019053339958191
+      },
+      {
+        "region_text": "Chia sé",
+        "predicted_label": "recipient_account",
+        "confidence": 0.4858455955982208
+      },
+      {
+        "region_text": "Luu änh",
+        "predicted_label": "recipient_account",
+        "confidence": 0.4132508635520935
+      },
+      {
+        "region_text": "Giói thiéu",
+        "predicted_label": "recipient_account",
+        "confidence": 0.39405328035354614
+      },
+      {
+        "region_text": "KH möi",
+        "predicted_label": "amount",
+        "confidence": 0.4383026361465454
+      },
+      {
+        "region_text": "ai khoan",
+        "predicted_label": "recipient_account",
+        "confidence": 0.41199421882629395
+      },
+      {
+        "region_text": "DAU TU THONG MINH",
+        "predicted_label": "amount",
+        "confidence": 0.3192662000656128
+      },
+      {
+        "region_text": "+2.6%/nam",
+        "predicted_label": "amount",
+        "confidence": 0.5053385496139526
+      },
+      {
+        "region_text": "KiCH HOAT NGAY",
+        "predicted_label": "amount",
+        "confidence": 0.34397512674331665
+      },
+      {
+        "region_text": "Vé trang chü",
+        "predicted_label": "recipient_account",
+        "confidence": 0.3524744510650635
+      },
+      {
+        "region_text": "Giao dich mói",
+        "predicted_label": "recipient_account",
+        "confidence": 0.33341261744499207
+      }
+    ]
+  },
+  {
+    "image": "4.png",
+    "fields": {
+      "recipient_bank": [
+        "VCBDigibank"
+      ],
+      "recipient_account": [
+        "93992111552004",
+        "11447437404"
+      ],
+      "amount": "10,000VND",
+      "datetime": "10:42ThüBay25/10/2025"
+    },
+    "debug_regions": [
+      {
+        "region_text": "10:42",
+        "predicted_label": "datetime",
+        "confidence": 0.5685344338417053
+      },
+      {
+        "region_text": "VCBDigibank",
+        "predicted_label": "recipient_bank",
+        "confidence": 0.46006882190704346
+      },
+      {
+        "region_text": "Giao dich thanh cng!",
+        "predicted_label": "recipient_account",
+        "confidence": 0.4263826012611389
+      },
+      {
+        "region_text": "10,000VND",
+        "predicted_label": "amount",
+        "confidence": 0.616939127445221
+      },
+      {
+        "region_text": "10:42ThüBay25/10/2025",
+        "predicted_label": "datetime",
+        "confidence": 0.799454927444458
+      },
+      {
+        "region_text": "Täi khoän/thé nhan",
+        "predicted_label": "amount",
+        "confidence": 0.38015419244766235
+      },
+      {
+        "region_text": "93992111552004",
+        "predicted_label": "recipient_account",
+        "confidence": 0.8892679810523987
+      },
+      {
+        "region_text": "Tén ngui nhan",
+        "predicted_label": "recipient_account",
+        "confidence": 0.33241015672683716
+      },
+      {
+        "region_text": "NGUYEN QUANG HUY",
+        "predicted_label": "recipient_account",
+        "confidence": 0.3227635622024536
+      },
+      {
+        "region_text": "Ngan häng nhan",
+        "predicted_label": "recipient_bank",
+        "confidence": 0.3052341938018799
+      },
+      {
+        "region_text": "Nganhang Quan Dö",
+        "predicted_label": "datetime",
+        "confidence": 0.2701421082019806
+      },
+      {
+        "region_text": "Nöi dung",
+        "predicted_label": "recipient_account",
+        "confidence": 0.41909489035606384
+      },
+      {
+        "region_text": "NGUYEN VIET AN",
+        "predicted_label": "amount",
+        "confidence": 0.402492880821228
+      },
+      {
+        "region_text": "chuyen tien",
+        "predicted_label": "recipient_account",
+        "confidence": 0.40756672620773315
+      },
+      {
+        "region_text": "Phi chuyén tién",
+        "predicted_label": "recipient_account",
+        "confidence": 0.26554441452026367
+      },
+      {
+        "region_text": "Miên phi",
+        "predicted_label": "amount",
+        "confidence": 0.47579193115234375
+      },
+      {
+        "region_text": "Hinh thüc chuyé'n",
+        "predicted_label": "recipient_account",
+        "confidence": 0.3037341237068176
+      },
+      {
+        "region_text": "Chuyén tién nhanh",
+        "predicted_label": "amount",
+        "confidence": 0.25037333369255066
+      },
+      {
+        "region_text": "24/7",
+        "predicted_label": "datetime",
+        "confidence": 0.4180721044540405
+      },
+      {
+        "region_text": "Ma giao dich",
+        "predicted_label": "recipient_account",
+        "confidence": 0.4032183885574341
+      },
+      {
+        "region_text": "11447437404",
+        "predicted_label": "recipient_account",
+        "confidence": 0.8416368365287781
+      },
+      {
+        "region_text": "Luu mau chuyén tién",
+        "predicted_label": "recipient_account",
+        "confidence": 0.27061301469802856
+      },
+      {
+        "region_text": "Thuc hién giao dich m‘i",
+        "predicted_label": "amount",
+        "confidence": 0.4816395938396454
+      }
+    ]
+  },
+  {
+    "image": "5.png",
+    "fields": {
+      "recipient_bank": [
+        "VetinBank"
+      ],
+      "recipient_account": [
+        "93992111552004"
+      ],
+      "amount": "10,000 VND",
+      "datetime": "25/10/2025 10:46"
+    },
+    "debug_regions": [
+      {
+        "region_text": "10:46 1",
+        "predicted_label": "datetime",
+        "confidence": 0.5920658111572266
+      },
+      {
+        "region_text": "ul 4G",
+        "predicted_label": "amount",
+        "confidence": 0.39467766880989075
+      },
+      {
+        "region_text": "Két quä giao dich",
+        "predicted_label": "recipient_bank",
+        "confidence": 0.3387600779533386
+      },
+      {
+        "region_text": "25/10/2025 10:46",
+        "predicted_label": "datetime",
+        "confidence": 0.86598801612854
+      },
+      {
+        "region_text": "400S25A15R3424GF",
+        "predicted_label": "amount",
+        "confidence": 0.5691366195678711
+      },
+      {
+        "region_text": "VetinBank",
+        "predicted_label": "recipient_bank",
+        "confidence": 0.5651426911354065
+      },
+      {
+        "region_text": "Chuyén tién thánh cöng!",
+        "predicted_label": "recipient_account",
+        "confidence": 0.38889411091804504
+      },
+      {
+        "region_text": "********6355",
+        "predicted_label": "amount",
+        "confidence": 0.7321932315826416
+      },
+      {
+        "region_text": "VU VAN HUY",
+        "predicted_label": "amount",
+        "confidence": 0.388092964887619
+      },
+      {
+        "region_text": "Tü täi khoán",
+        "predicted_label": "amount",
+        "confidence": 0.43715769052505493
+      },
+      {
+        "region_text": "Dén täi khoán",
+        "predicted_label": "recipient_account",
+        "confidence": 0.4216133952140808
+      },
+      {
+        "region_text": "93992111552004",
+        "predicted_label": "recipient_account",
+        "confidence": 0.8892679810523987
+      },
+      {
+        "region_text": "NGUYEN QUANG HUY",
+        "predicted_label": "recipient_account",
+        "confidence": 0.3227635622024536
+      },
+      {
+        "region_text": "Ngán häng",
+        "predicted_label": "recipient_account",
+        "confidence": 0.28296172618865967
+      },
+      {
+        "region_text": "MB_Ngán háng Quán di",
+        "predicted_label": "recipient_account",
+        "confidence": 0.34344470500946045
+      },
+      {
+        "region_text": "Sö tién",
+        "predicted_label": "amount",
+        "confidence": 0.48071014881134033
+      },
+      {
+        "region_text": "10,000 VND",
+        "predicted_label": "amount",
+        "confidence": 0.7586482763290405
+      },
+      {
+        "region_text": "Mui Nghin Döng",
+        "predicted_label": "recipient_account",
+        "confidence": 0.4179600477218628
+      },
+      {
+        "region_text": "Phi",
+        "predicted_label": "amount",
+        "confidence": 0.31831732392311096
+      },
+      {
+        "region_text": "Mi&n phi",
+        "predicted_label": "amount",
+        "confidence": 0.3435305058956146
+      },
+      {
+        "region_text": "Nöi dung",
+        "predicted_label": "recipient_account",
+        "confidence": 0.41909489035606384
+      },
+      {
+        "region_text": "VU VAN HUY chuyen tien",
+        "predicted_label": "amount",
+        "confidence": 0.41644567251205444
+      },
+      {
+        "region_text": "TAO QR RIENG",
+        "predicted_label": "amount",
+        "confidence": 0.3851774334907532
+      },
+      {
+        "region_text": "NHAN TIEN TiCH TAC",
+        "predicted_label": "amount",
+        "confidence": 0.37093737721443176
+      },
+      {
+        "region_text": "TAO NGAY!",
+        "predicted_label": "recipient_account",
+        "confidence": 0.3585053086280823
+      },
+      {
+        "region_text": "V Täi vé",
+        "predicted_label": "recipient_account",
+        "confidence": 0.43364226818084717
+      },
+      {
+        "region_text": "Chia sé",
+        "predicted_label": "recipient_account",
+        "confidence": 0.4858455955982208
+      },
+      {
+        "region_text": "Luu danh ba",
+        "predicted_label": "recipient_bank",
+        "confidence": 0.432767778635025
+      }
+    ]
+  },
+  {
+    "image": "6.png",
+    "fields": {
+      "recipient_bank": [
+        "MBBank"
+      ],
+      "recipient_account": [
+        "93992111552004"
+      ],
+      "amount": "Thi gian thanh",
+      "datetime": "10:45-25/10/2025"
+    },
+    "debug_regions": [
+      {
+        "region_text": "Két quä giao dich",
+        "predicted_label": "recipient_bank",
+        "confidence": 0.3387600779533386
+      },
+      {
+        "region_text": "Giao dich thanh cng",
+        "predicted_label": "amount",
+        "confidence": 0.4977772831916809
+      },
+      {
+        "region_text": "10.000d",
+        "predicted_label": "amount",
+        "confidence": 0.5043855905532837
+      },
+      {
+        "region_text": "@ Thanh cöng",
+        "predicted_label": "recipient_account",
+        "confidence": 0.40952396392822266
+      },
+      {
+        "region_text": "Giao dich",
+        "predicted_label": "recipient_account",
+        "confidence": 0.3757096529006958
+      },
+      {
+        "region_text": "105092825682>",
+        "predicted_label": "recipient_account",
+        "confidence": 0.8532616496086121
+      },
+      {
+        "region_text": "Thi gian thanh",
+        "predicted_label": "amount",
+        "confidence": 0.5243930816650391
+      },
+      {
+        "region_text": "10:45-25/10/2025",
+        "predicted_label": "datetime",
+        "confidence": 0.8971870541572571
+      },
+      {
+        "region_text": "toän",
+        "predicted_label": "recipient_account",
+        "confidence": 0.4390396475791931
+      },
+      {
+        "region_text": "Chia sée",
+        "predicted_label": "recipient_account",
+        "confidence": 0.41839006543159485
+      },
+      {
+        "region_text": "Bién lai chuyén tién",
+        "predicted_label": "recipient_account",
+        "confidence": 0.41892242431640625
+      },
+      {
+        "region_text": "Ngui nhán",
+        "predicted_label": "recipient_account",
+        "confidence": 0.3910452723503113
+      },
+      {
+        "region_text": "NGUYEN QUANG HUY",
+        "predicted_label": "recipient_account",
+        "confidence": 0.3227635622024536
+      },
+      {
+        "region_text": "Sö thé/TK",
+        "predicted_label": "amount",
+        "confidence": 0.21976333856582642
+      },
+      {
+        "region_text": "93992111552004",
+        "predicted_label": "recipient_account",
+        "confidence": 0.8892679810523987
+      },
+      {
+        "region_text": "Ngan hang",
+        "predicted_label": "recipient_account",
+        "confidence": 0.40356138348579407
+      },
+      {
+        "region_text": "MBBank",
+        "predicted_label": "recipient_bank",
+        "confidence": 0.5057952404022217
+      },
+      {
+        "region_text": "PHAM DUC HOANG chuyen",
+        "predicted_label": "recipient_account",
+        "confidence": 0.25732046365737915
+      },
+      {
+        "region_text": "Tin nhän",
+        "predicted_label": "amount",
+        "confidence": 0.33995890617370605
+      },
+      {
+        "region_text": "tien qua MoMo",
+        "predicted_label": "recipient_account",
+        "confidence": 0.26044929027557373
+      },
+      {
+        "region_text": "Hoän 500d",
+        "predicted_label": "amount",
+        "confidence": 0.4942091405391693
+      },
+      {
+        "region_text": "Khi chuyén tién dén MoMo...",
+        "predicted_label": "recipient_account",
+        "confidence": 0.17064130306243896
+      },
+      {
+        "region_text": "Chuyén/",
+        "predicted_label": "recipient_account",
+        "confidence": 0.35509029030799866
+      },
+      {
+        "region_text": "nhän tien",
+        "predicted_label": "recipient_account",
+        "confidence": 0.396051824092865
+      },
+      {
+        "region_text": "Thu thap",
+        "predicted_label": "amount",
+        "confidence": 0.36655086278915405
+      }
+    ]
+  },
+  {
+    "image": "7.png",
+    "fields": {
+      "recipient_bank": [
+        ""
+      ],
+      "recipient_account": [],
+      "amount": "10,000 VND",
+      "datetime": "HUY/NHTMCP Quän D6i vao lüc 25/10/2025"
+    },
+    "debug_regions": [
+      {
+        "region_text": "BIDV",
+        "predicted_label": "recipient_account",
+        "confidence": 0.4516664445400238
+      },
+      {
+        "region_text": "Giao dich thanh cng",
+        "predicted_label": "amount",
+        "confidence": 0.4977772831916809
+      },
+      {
+        "region_text": "10,000 VND",
+        "predicted_label": "amount",
+        "confidence": 0.7586482763290405
+      },
+      {
+        "region_text": "So tham chiéu",
+        "predicted_label": "recipient_account",
+        "confidence": 0.36249038577079773
+      },
+      {
+        "region_text": "020097048810251046592025SQVS710060",
+        "predicted_label": "recipient_account",
+        "confidence": 0.8167840242385864
+      },
+      {
+        "region_text": "Quy khách da chuyén thanh cng dén sö tai",
+        "predicted_label": "recipient_account",
+        "confidence": 0.2953077256679535
+      },
+      {
+        "region_text": "khoän 93992111552004/NGUYEN QUANG",
+        "predicted_label": "recipient_account",
+        "confidence": 0.5614309310913086
+      },
+      {
+        "region_text": "HUY/NHTMCP Quän D6i vao lüc 25/10/2025",
+        "predicted_label": "datetime",
+        "confidence": 0.5541149377822876
+      },
+      {
+        "region_text": "10:46:56.Ni dungBUI NGUYEN CONG BANG",
+        "predicted_label": "datetime",
+        "confidence": 0.43718212842941284
+      },
+      {
+        "region_text": "Chuyen tien",
+        "predicted_label": "recipient_account",
+        "confidence": 0.3798748254776001
+      },
+      {
+        "region_text": "Luu änh",
+        "predicted_label": "recipient_account",
+        "confidence": 0.4132508635520935
+      },
+      {
+        "region_text": "Chia sé",
+        "predicted_label": "recipient_account",
+        "confidence": 0.4858455955982208
+      },
+      {
+        "region_text": "Trang chü",
+        "predicted_label": "recipient_account",
+        "confidence": 0.36578717827796936
+      },
+      {
+        "region_text": "Güi email",
+        "predicted_label": "recipient_account",
+        "confidence": 0.4844996929168701
+      },
+      {
+        "region_text": "Thém väo quán",
+        "predicted_label": "recipient_account",
+        "confidence": 0.4576913118362427
+      },
+      {
+        "region_text": "ly chi tieu",
+        "predicted_label": "amount",
+        "confidence": 0.3289453387260437
+      },
+      {
+        "region_text": "Luu mäu",
+        "predicted_label": "recipient_account",
+        "confidence": 0.3590063452720642
+      },
+      {
+        "region_text": "chuyén tién",
+        "predicted_label": "recipient_account",
+        "confidence": 0.3674848973751068
+      }
+    ]
+  }
+]
